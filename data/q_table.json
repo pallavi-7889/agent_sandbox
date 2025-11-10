@@ -1,0 +1,14 @@
+{
+  "few||mark_read": 1.5951800691889553,
+  "no_mail||notify": -0.1104,
+  "no_mail||check_mail": 0.9959002733364665,
+  "few||check_mail": 0.669072131201504,
+  "many||mark_read": 1.5967145541427135,
+  "no_mail||mark_read": 0.546063969238053,
+  "no_mail||delay": 0.7376819476834853,
+  "few||delay": 0.6942311980759807,
+  "few||notify": 1.3548745838595677,
+  "many||check_mail": 0.986513803630001,
+  "many||notify": 4.997266787391435,
+  "many||delay": 3.7884148384127965
+}
